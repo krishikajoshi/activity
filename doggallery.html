@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grids</title>
+  <style>
+    .box {
+      background-color: lavender;
+      border: 4px solid white;
+      
+       }
+       .box img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+       }
+    .container {
+      border: 2px solid black;
+      background-color: beige;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3,1fr);
+      gap: 10px 20px;
+      height:1600px;
+      width: 1600px;
+      margin: auto;
+      
+      
+      /* row-gap: 20px; */
+      /* column-gap: 40px; */
+    }
+   
+      </style>
+</head>
+<body>
+    <h1>Dog Gallery 🐶 </h2>
+  <div class="container">
+    <div class="box" id="box1"><img src="https://static.vecteezy.com/system/resources/thumbnails/008/951/892/small_2x/cute-puppy-pomeranian-mixed-breed-pekingese-dog-run-on-the-grass-with-happiness-photo.jpg"></div>
+    <div class="box" id="box2"><img src="https://i.pinimg.com/564x/00/ef/85/00ef85c18fe9be78c0ff6a841f2e4775.jpg"></div>
+    <div class="box" id="box3"><img src="https://media.gettyimages.com/id/1517829531/video/joyful-toy-poodle-romps-with-ball-on-sunny-grass-embracing-summer-play.jpg?s=640x640&k=20&c=S2aNmbvdNDly3RXTt7qPK6Yi-Pj5Q7L8j1-w_2YN1jQ="></div>
+    <div class="box" id="box4"><img src="https://d2zp5xs5cp8zlg.cloudfront.net/image-59328-800.jpg"></div>
+    <div class="box" id="box5"><img src="https://pet-health-content-media.chewy.com/wp-content/uploads/2025/06/04185131/Chow-Chow-.jpg"></div>
+    <div class="box" id="box6"><img src="https://d2zp5xs5cp8zlg.cloudfront.net/image-73010-800.jpg"></div>
+    <div class="box" id="box7"><img src="https://w0.peakpx.com/wallpaper/690/267/HD-wallpaper-cute-dog-flower-cute-garden-dog.jpg"></div>
+    <div class="box" id="box8"><img src="https://paradepets.com/.image/w_3840,q_auto:good,c_limit/MTkxMzY1Nzg4NjczMzIwNTQ2/cutest-dog-breeds-jpg.jpg"></div>
+    <div class="box" id="box9"><img src="https://hips.hearstapps.com/hmg-prod/images/samoyed-dog-breed-1614161153.jpg"></div>
+    
+    
+  </div>
+</body>
+
+</html>

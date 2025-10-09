@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .ferriswheel {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      border: 2px solid black;
+      border-radius: 50%;
+      animation-name: spin;
+      animation-duration: 10s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+    .spoke {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 50%;
+      height: 2px;
+      background: black;
+      transform-origin: left center;
+    }
+    .spoke1 { transform: rotate(0deg); }
+    .spoke2{ transform: rotate(60deg); }
+    .spoke3 { transform: rotate(120deg); }
+    .spoke4 { transform: rotate(180deg); }
+    .spoke5 { transform: rotate(240deg); }
+    .spoke6{ transform: rotate(300deg); }
+     .cabin {
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      background: yellow;
+      transform: translate(-50%, -50%) rotate(0deg);
+      animation-name: cabin-spin, colorchange;
+      animation-duration: 10s, 6s;
+      animation-timing-function: linear, linear;
+      animation-iteration-count: infinite, infinite;
+    }
+    .cabin1 { top: 0%; left: 50%; }
+    .cabin2 { top: 25%; left: 93%; }
+    .cabin3 { top: 75%; left: 93%; }
+    .cabin4{ top: 100%; left: 50%; }
+    .cabin5{ top: 75%; left: 7%; }
+    .cabin6{ top: 25%; left: 7%; }
+    @keyframes spin {
+      from {
+         transform: rotate(0deg);
+         }
+      to   {
+         transform: rotate(360deg); 
+        }
+    }
+    @keyframes cabin-spin {
+      from {
+         transform: translate(-50%, -50%) rotate(0deg); 
+        }
+      to   { 
+        transform: translate(-50%, -50%) rotate(-360deg); 
+    }
+    }
+    @keyframes colorchange {
+      0% {
+         background: yellow; }
+      35% { background: purple;
+     }
+      70% { 
+        background: brown; 
+    }
+      100% { 
+        background: yellow; 
+    }
+    }
+    </style>
+    <body>
+    <div class="ferriswheel">
+    <div class="spoke spoke1"></div>
+    <div class="spoke spoke2 "></div>
+    <div class="spoke spoke3"></div>
+    <div class="spoke spoke4"></div>
+    <div class="spoke spoke5"></div>
+    <div class="spoke spoke6"></div>
+    <div class="cabin cabin1"></div>
+    <div class="cabin cabin2"></div>
+    <div class="cabin cabin3"></div>
+    <div class="cabin cabin4"></div>
+    <div class="cabin cabin5"></div>
+    <div class="cabin cabin6"></div>
+  </div>
+
+    </body>
+</html>

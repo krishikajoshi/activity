@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+         
+            background-color: #f0f2f5; 
+    
+        }
+        .card{
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            border-radius: 16px; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .left{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-right: 15px;
+        }
+        img{
+           width: 150px;
+           height: 150px;
+           background-color: #ccc; 
+           border-radius: 50%; 
+           margin-bottom: 10px;
+           
+        }
+        h2{
+            font-size: 1.5-2rem; 
+            font-weight: bold;
+            white-space: nowrap;
+        }
+        .right{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+        p{
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+        .actions{
+            display: flex;
+            gap: 10px;
+            margin-top: auto; 
+            margin-bottom: 40px;
+        }
+        .btn{
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn1{
+            background-color: #007bff; /* Blue button */
+            color: white;
+            border: 1px solid #007bff;
+        }
+        .btn1:hover{
+            background-color: #0056b3;
+        }
+        .btn2{
+            background-color: #007bff; 
+            color: white;
+            border: 1px solid #007bff;
+        }
+        .btn2:hover{
+            background-color: #f0f0f0;
+        }
+        @media (max-width: 640px){
+            .card{
+                display: flex;
+                flex-direction: column;
+                width: 70vh;
+                justify-content: center;
+
+            }
+            img{
+                height: 150px;
+                width: 150px;
+                border-radius: 5%;
+                margin-bottom: 3px;
+            }
+            .btn{
+                width: 90%; 
+                display: block; 
+                margin: auto;
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="left">
+            <img src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_640.png" alt="MyPic">
+            <h2>Krishika Joshi</h2>
+        </div>
+        <div class="right">
+            <p>Web Designer & JavaScript Enthusiast. Loves clean, creative layouts and good coffee!</p>
+            <div class="actions">
+            <a href="#" class="btn btn1">Contact</a>
+            <a href="#" class="btn btn2" >Portfolio</a>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
